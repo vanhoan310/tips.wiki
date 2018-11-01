@@ -3,3 +3,6 @@
 
 2. You can check them out as local branches with:
 `git checkout -b LocalName origin/remotebranchname`
+
+3. Download a local branch and make a new branch from that
+`git checkout -b newlocalbranchname origin/branch-name`
