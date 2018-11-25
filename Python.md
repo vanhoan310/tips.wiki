@@ -7,3 +7,6 @@
 3. Run command line.
 import os
 os.system("./test")
+
+[https://unix.stackexchange.com/questions/238180/execute-shell-commands-in-python]
+(https://unix.stackexchange.com/questions/238180/execute-shell-commands-in-python)
