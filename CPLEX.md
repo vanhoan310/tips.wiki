@@ -1,0 +1,2 @@
+1. Add and remove constraints
+[https://stackoverflow.com/questions/35307719/removing-constraint-from-a-model-in-cplex-c-concert-tech?rq=1](https://stackoverflow.com/questions/35307719/removing-constraint-from-a-model-in-cplex-c-concert-tech?rq=1)
