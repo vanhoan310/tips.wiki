@@ -1,0 +1,2 @@
+1. Convert proteins and genes id
+https://www.uniprot.org/uniprot/?query=yourlist:M20181207E6AB09CADA7E802395C04DE1AF96DA0E2FD1B2N&sort=yourlist:M20181207E6AB09CADA7E802395C04DE1AF96DA0E2FD1B2N&columns=yourlist(M20181207E6AB09CADA7E802395C04DE1AF96DA0E2FD1B2N),id,entry%20name,reviewed,protein%20names,genes,organism,length
