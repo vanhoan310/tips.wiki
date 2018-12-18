@@ -10,6 +10,6 @@ https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-
 4. __Different indices Numpy vs Pandas__ <br>
 `x = np.array[[1,2,3],[4,5,6]]` <br>
 `x[[0,1],[0,1]] => [1, 5]` <br>
-`y = pd.DataFrame(x, ['A', 'B', 'C'], ['1', '2'])` <br>
-`y.loc[['A', 'B'], ['1', '2']]` => 2x2 matrix. 
+`y = pd.DataFrame(x, ['1', '2'], ['A', 'B', 'C'])` <br>
+`y.loc[['1', '2'], ['A', 'B']]` => 2x2 matrix. 
  
