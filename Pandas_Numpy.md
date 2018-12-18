@@ -12,4 +12,6 @@ https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-
 `x[[0,1],[0,1]] => [1, 5]` <br>
 `y = pd.DataFrame(x, ['1', '2'], ['A', 'B', 'C'])` <br>
 `y.loc[['1', '2'], ['A', 'B']]` => 2x2 matrix. 
- 
+
+5. Conditional selection
+df = pd.DataFrame
