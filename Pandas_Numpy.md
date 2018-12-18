@@ -7,10 +7,9 @@ https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-
 3. Create a pandas array with row and column names <br>
 `expression_matrix_pd = pd.DataFrame(expression_matrix_np, columns = ['a','b']//expression_matrix.columns, index = ['1','2']//expression_matrix.index)`
 
-4. __Different indices Numpy vs Pandas__
-x = np.array[[1,2,3],[4,5,6]] <br>
-x[[0,1],[0,1]] => [1, 5]
-
-y = pd.DataFrame(x, ['A', 'B', 'C'], ['1', '2']) <br>
-y.loc[['A', 'B'], ['1', '2']] => 2x2 matrix. 
+4. __Different indices Numpy vs Pandas__ <br>
+`x = np.array[[1,2,3],[4,5,6]]` <br>
+`x[[0,1],[0,1]] => [1, 5]` <br>
+`y = pd.DataFrame(x, ['A', 'B', 'C'], ['1', '2'])` <br>
+`y.loc[['A', 'B'], ['1', '2']]` => 2x2 matrix. 
  
