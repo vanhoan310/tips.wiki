@@ -28,6 +28,8 @@ and more https://software.intel.com/en-us/articles/choosing-the-right-threading-
 https://stackoverflow.com/questions/22146094/why-should-i-use-a-pointer-rather-than-the-object-itself <br>
 1. Common mistakes https://www.quora.com/Which-common-mistakes-do-beginner-C-programmers-often-commit
 
-
+__Note__
+1. return will make a copy. How to avoid it?
+https://stackoverflow.com/questions/395123/raii-and-smart-pointers-in-c
 
 
