@@ -1,0 +1,1 @@
+https://www.oreilly.com/ideas/lessons-learned-turning-machine-learning-models-into-real-products-and-services
