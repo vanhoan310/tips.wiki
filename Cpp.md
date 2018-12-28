@@ -30,6 +30,7 @@ https://stackoverflow.com/questions/22146094/why-should-i-use-a-pointer-rather-t
 
 __Note__
 1. return will make a copy. How to avoid it?
-https://stackoverflow.com/questions/395123/raii-and-smart-pointers-in-c
+https://stackoverflow.com/questions/395123/raii-and-smart-pointers-in-c 
+1. When we should use pointers? https://stackoverflow.com/questions/22146094/why-should-i-use-a-pointer-rather-than-the-object-itself
 
 
