@@ -12,3 +12,6 @@ https://unix.stackexchange.com/questions/238180/execute-shell-commands-in-python
 4. Important concepts in Python
 https://www.quora.com/What-are-the-most-important-topics-to-learn-in-Python
 
+5. Python style
+https://www.python.org/dev/peps/pep-0008/
+
