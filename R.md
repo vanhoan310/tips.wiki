@@ -1,3 +1,8 @@
+1. Install conda <br>
+https://stackoverflow.com/questions/38534383/how-to-set-up-conda-installed-r-for-use-with-rstudio <br>
+`conda install -c r rstudio` <br>
+`install.packages("png", "/home/user/anaconda3/lib/R/library")`
+
 1. Factor
 `https://stackoverflow.com/questions/4329635/levels-in-r-dataframe`
 
