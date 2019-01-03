@@ -1,5 +1,6 @@
 1. Install conda <br>
 https://stackoverflow.com/questions/38534383/how-to-set-up-conda-installed-r-for-use-with-rstudio <br>
+http://tinyheero.github.io/2016/11/12/bioconductor-conda.html <br>
 `conda install -c r rstudio` <br>
 `install.packages("png", "/home/user/anaconda3/lib/R/library")`
 
