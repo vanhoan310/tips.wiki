@@ -1,4 +1,6 @@
 __Need to USE/LEARN__
+https://github.com/vanhoan310/CppCoreGuidelines/blob/master/CppCoreGuidelines.md
+
  * Constant correctness
 *  Smart poiners
 * Rule of 5
