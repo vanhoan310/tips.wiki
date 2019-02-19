@@ -7,7 +7,7 @@ https://www.biorxiv.org/content/biorxiv/early/2019/02/08/544346.full.pdf
 3. MethCP: Differentially Methylated Region Detection with Change Point Models <br>
 https://www.biorxiv.org/content/biorxiv/early/2018/10/29/265116.full.pdf
 
-4. : Geometric Sketching Compactly Summarizes the Single-Cell Transcriptomic Landscape <br>
+4. Geometric Sketching Compactly Summarizes the Single-Cell Transcriptomic Landscape <br>
 https://www.biorxiv.org/content/biorxiv/early/2019/01/31/536730.1.full.pdf
 
 5. On the Complexity of Sequence to Graph Alignment <br>
