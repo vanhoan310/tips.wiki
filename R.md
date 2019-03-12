@@ -9,3 +9,6 @@ http://tinyheero.github.io/2016/11/12/bioconductor-conda.html <br>
 
 2. Tutorial
 http://www.kateto.net/wp-content/uploads/2016/01/NetSciX_2016_Workshop.pdf
+
+3. Fix R no connection
+http://tinyheero.github.io/2016/11/12/bioconductor-conda.html
