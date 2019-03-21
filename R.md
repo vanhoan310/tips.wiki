@@ -16,4 +16,7 @@ http://tinyheero.github.io/2016/11/12/bioconductor-conda.html
 4. Install Seurat with fake hdf5r
 https://github.com/UCSF-TI/fake-hdf5r
 
+5. Fix igraph install
+https://github.com/igraph/rigraph/issues/274
+
 $: access the column data of the object. 
