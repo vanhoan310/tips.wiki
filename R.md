@@ -19,4 +19,9 @@ https://github.com/UCSF-TI/fake-hdf5r
 5. Fix igraph install
 https://github.com/igraph/rigraph/issues/274
 
+6. Set paths (temporary)
+.libPaths("/usr/local/include")
+
+https://stackoverflow.com/questions/15170399/change-r-default-library-path-using-libpaths-in-rprofile-site-fails-to-work
+
 $: access the column data of the object. 
