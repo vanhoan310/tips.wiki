@@ -3,3 +3,5 @@
 
 [https://serverfault.com/questions/96406/kill-a-screen-but-not-all-screens](https://serverfault.com/questions/96406/kill-a-screen-but-not-all-screens)
 
+2. Kill a screen
+Crl + A -> K -> y
