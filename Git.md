@@ -22,4 +22,5 @@ https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-man
 **6. Install git on local machine **
 http://joemaller.com/908/how-to-install-git-on-a-shared-host/
 
-7. Git pull: git pull https://github.com/vanhoan310/scRNAseq_clustering_benchmark
+7. Git pull/push: git pull https://github.com/vanhoan310/scRNAseq_clustering_benchmark <br>
+git push https://github.com/vanhoan310/scRNAseq_clustering_benchmark.git
