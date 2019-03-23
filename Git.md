@@ -19,5 +19,7 @@
 **5. Create and manage branches** <br>
 https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
 
-**6. Install git on local machine
+**6. Install git on local machine **
 http://joemaller.com/908/how-to-install-git-on-a-shared-host/
+
+7. Git pull: git pull https://github.com/vanhoan310/scRNAseq_clustering_benchmark
