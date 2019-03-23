@@ -22,6 +22,9 @@ https://github.com/igraph/rigraph/issues/274
 6. Set paths (temporary)
 .libPaths("/usr/local/include")
 
+7. Parallel 2 foreach
+https://stackoverflow.com/questions/31357439/parallel-foreach-with-two-arguments
+
 https://stackoverflow.com/questions/15170399/change-r-default-library-path-using-libpaths-in-rprofile-site-fails-to-work
 
 $: access the column data of the object. 
