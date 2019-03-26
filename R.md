@@ -1,3 +1,7 @@
+## TUTORIAL ##
+https://docs.google.com/document/d/1vT4QiUeSAXc2YEU3LOCWgaZvYvUY6Dod3qrCvaUeepg/edit
+
+## TIPS ##
 1. Install conda <br>
 https://stackoverflow.com/questions/38534383/how-to-set-up-conda-installed-r-for-use-with-rstudio <br>
 http://tinyheero.github.io/2016/11/12/bioconductor-conda.html <br>
@@ -23,8 +27,5 @@ https://github.com/igraph/rigraph/issues/274
 .libPaths("/usr/local/include")
 
 7. Parallel 2 foreach
-https://stackoverflow.com/questions/31357439/parallel-foreach-with-two-arguments
-
+https://stackoverflow.com/questions/31357439/parallel-foreach-with-two-arguments <br>
 https://stackoverflow.com/questions/15170399/change-r-default-library-path-using-libpaths-in-rprofile-site-fails-to-work
-
-$: access the column data of the object. 
