@@ -15,3 +15,6 @@ https://www.quora.com/What-are-the-most-important-topics-to-learn-in-Python
 5. Python style
 https://www.python.org/dev/peps/pep-0008/
 
+6. Important *
+https://www.python-course.eu/python3_properties.php
+
