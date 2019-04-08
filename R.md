@@ -28,7 +28,7 @@ https://github.com/igraph/rigraph/issues/274
 
 6. Set paths (temporary)
 .libPaths("/usr/local/include") <br>
-.libPaths("/home/vanhoan310/miniconda3/lib/R/library")
+.libPaths(c( .libPaths(),"/home/vanhoan310/miniconda3/lib/R/library"))
 
 
 7. Parallel 2 foreach
