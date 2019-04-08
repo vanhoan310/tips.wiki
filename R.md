@@ -28,8 +28,8 @@ https://github.com/igraph/rigraph/issues/274
 
 6. Set paths (temporary)
 .libPaths("/usr/local/include") <br>
-.libPaths(c( .libPaths(),"/home/vanhoan310/miniconda3/lib/R/library"))
-
+.libPaths(c( .libPaths(),"/home/vanhoan310/miniconda3/lib/R/library")) <br>
+https://stackoverflow.com/questions/15170399/change-r-default-library-path-using-libpaths-in-rprofile-site-fails-to-work
 
 7. Parallel 2 foreach
 https://stackoverflow.com/questions/31357439/parallel-foreach-with-two-arguments <br>
