@@ -1,5 +1,8 @@
 ## TUTORIAL ##
-https://docs.google.com/document/d/1vT4QiUeSAXc2YEU3LOCWgaZvYvUY6Dod3qrCvaUeepg/edit
+1. Tutorial
+https://docs.google.com/document/d/1vT4QiUeSAXc2YEU3LOCWgaZvYvUY6Dod3qrCvaUeepg/edit <br>
+2. Specific to SC3, SingleCellExperiment object
+https://docs.google.com/document/d/1_x12Gta9WsGMA3DUATxG6DypdwuwSNZDK2vr8P3PWrM/edit
 
 ## TIPS ##
 1. Install conda <br>
