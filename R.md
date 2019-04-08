@@ -27,7 +27,9 @@ https://github.com/UCSF-TI/fake-hdf5r
 https://github.com/igraph/rigraph/issues/274
 
 6. Set paths (temporary)
-.libPaths("/usr/local/include")
+.libPaths("/usr/local/include") <br>
+.libPaths("/home/vanhoan310/miniconda3/lib/R/library")
+
 
 7. Parallel 2 foreach
 https://stackoverflow.com/questions/31357439/parallel-foreach-with-two-arguments <br>
