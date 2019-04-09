@@ -38,3 +38,6 @@ https://stackoverflow.com/questions/15170399/change-r-default-library-path-using
 8. HDF5
 https://pachterlab.github.io/kallisto/local_build.html <br>
 install.packages('hdf5r', configure.args = '--with-hdf5=/home/vanhoan310/bin/h5cc')
+
+9. Seurat libpath
+export LD_LIBRARY_PATH=/home/vanhoan310/lib:$LD_LIBRARY_PATH
