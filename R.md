@@ -36,5 +36,5 @@ https://stackoverflow.com/questions/31357439/parallel-foreach-with-two-arguments
 https://stackoverflow.com/questions/15170399/change-r-default-library-path-using-libpaths-in-rprofile-site-fails-to-work
 
 8. HDF5
-
+https://pachterlab.github.io/kallisto/local_build.html <br>
 install.packages('hdf5r', configure.args = '--with-hdf5=/home/vanhoan310/bin/h5cc')
