@@ -37,4 +37,4 @@ https://stackoverflow.com/questions/15170399/change-r-default-library-path-using
 
 8. HDF5
 
-install.packages('hdf5r', configure.args = '--with-hdf5=/data/hoan/tools/hdf5/bin/h5cc')
+install.packages('hdf5r', configure.args = '--with-hdf5=/home/vanhoan310/bin/h5cc')
