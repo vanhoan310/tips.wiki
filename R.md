@@ -34,3 +34,7 @@ https://stackoverflow.com/questions/15170399/change-r-default-library-path-using
 7. Parallel 2 foreach
 https://stackoverflow.com/questions/31357439/parallel-foreach-with-two-arguments <br>
 https://stackoverflow.com/questions/15170399/change-r-default-library-path-using-libpaths-in-rprofile-site-fails-to-work
+
+8. HDF5
+
+install.packages('hdf5r', configure.args = '--with-hdf5=/data/hoan/tools/hdf5/bin/h5cc')
