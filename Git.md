@@ -22,12 +22,5 @@ http://joemaller.com/908/how-to-install-git-on-a-shared-host/
 7. Git pull/push: git pull https://github.com/vanhoan310/scRNAseq_clustering_benchmark <br>
 git push https://github.com/vanhoan310/scRNAseq_clustering_benchmark.git
 
-8. Remove large files <br>
-`$ git rm --cached giant_file` <br>
-`# Stage our giant file for removal, but leave it on disk` <br>
-`git commit --amend -CHEAD` <br>
-`# Amend the previous commit with your change`<br>
-`# Simply making a new commit won't work, as you need`<br>
-`# to remove the file from the unpushed history as well`<br>
-`git push`<br>
-`# Push our rewritten, smaller commit`<br>
+8. Git reset to some commit <br>
+https://stackoverflow.com/questions/4114095/how-to-revert-a-git-repository-to-a-previous-commit
