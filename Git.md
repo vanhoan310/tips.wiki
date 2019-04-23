@@ -27,4 +27,4 @@ https://stackoverflow.com/questions/4114095/how-to-revert-a-git-repository-to-a-
 
 9. Big file error (DON'T REMOVE FILE)
 https://stackoverflow.com/questions/19573031/cant-push-to-github-because-of-large-file-which-i-already-deleted <br>
-git filter-branch --index-filter 'git rm -r --cached --ignore-unmatch landmark_based_sc/octave-workspace ' HEAD
+`git filter-branch --index-filter 'git rm -r --cached --ignore-unmatch landmark_based_sc/octave-workspace ' HEAD`
