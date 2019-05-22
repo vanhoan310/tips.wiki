@@ -49,3 +49,8 @@ http://www.linuxfromscratch.org/blfs/view/svn/general/gsl.html <br>
  3) Run command CFLAGS="-I/home/vanhoan310/gsl/include" LDFLAGS="-L/home/vanhoan310/gsl/lib -lgsl -lgslcblas" R <br>
  4) install.packages("gsl")
 
+11. My libpath
+> .libPaths()
+[1] "/home/vanhoan310/R/x86_64-redhat-linux-gnu-library/3.5"
+[2] "/usr/lib64/R/library"                                  
+[3] "/usr/share/R/library" 
