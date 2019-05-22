@@ -41,3 +41,10 @@ install.packages('hdf5r', configure.args = '--with-hdf5=/home/vanhoan310/bin/h5c
 
 9. Seurat libpath <br>
 export LD_LIBRARY_PATH=/home/vanhoan310/lib:$LD_LIBRARY_PATH
+
+10. Install gsl
+ 1) Install gsl 2.2 from source: https://coral.ise.lehigh.edu/jild13/2016/07/11/hello/ to /home/vanhoan310/gls <br>
+ 2) Copy file /home/vanhoan310/gls/gsl-config to /usr/bin/gsl-config <br>
+ 3) Run command CFLAGS="-I/home/vanhoan310/gsl/include" LDFLAGS="-L/home/vanhoan310/gsl/lib -lgsl -lgslcblas" R <br>
+ 4) install.packages("gsl")
+
