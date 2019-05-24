@@ -1,2 +1,5 @@
 1. Code example with VIM:
 https://www.youtube.com/watch?v=F6-phM56H-Q
+
+2. Useful tutorials:
+https://medium.freecodecamp.org/learn-linux-vim-basic-features-19134461ab85 <br>
