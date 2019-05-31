@@ -1,0 +1,2 @@
+1. LSH: fast approximation of nearest neighbors. Identify similar gene/ duplicated documents/ K-NN construction, find similar songs, etc,
+https://towardsdatascience.com/fast-near-duplicate-image-search-using-locality-sensitive-hashing-d4c16058efcb
