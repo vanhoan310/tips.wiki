@@ -1,4 +1,6 @@
 1. SVD & PCA <br>
 https://medium.com/@jonathan_hui/machine-learning-singular-value-decomposition-svd-principal-component-analysis-pca-1d45e885e491
-2. LSH: fast approximation of nearest neighbors. Identify similar gene/ duplicated documents/ K-NN construction, find similar songs, etc,
-https://towardsdatascience.com/fast-near-duplicate-image-search-using-locality-sensitive-hashing-d4c16058efcb
+2. LSH: fast approximation of nearest neighbors. Identify similar gene/ duplicated documents/ K-NN construction, find similar songs, etc, <br>
+https://towardsdatascience.com/fast-near-duplicate-image-search-using-locality-sensitive-hashing-d4c16058efcb <br>
+https://www.youtube.com/watch?v=LqcwaW2YE_c
+
