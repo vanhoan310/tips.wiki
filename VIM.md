@@ -6,3 +6,5 @@ https://medium.freecodecamp.org/learn-linux-vim-basic-features-19134461ab85 <br>
 https://www.youtube.com/watch?v=E-ZbrtoSuzw <br>
 https://www.youtube.com/watch?v=5r6yzFEXajQ
 
+3. Comments:
+https://github.com/tomtom/tcomment_vim
