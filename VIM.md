@@ -8,3 +8,6 @@ https://www.youtube.com/watch?v=5r6yzFEXajQ
 
 3. Comments:
 https://github.com/tomtom/tcomment_vim
+
+4. Buffer to tab
+https://vi.stackexchange.com/questions/4091/how-to-bind-a-set-of-buffers-to-a-tab
