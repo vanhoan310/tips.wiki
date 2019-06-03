@@ -31,3 +31,6 @@ https://stackoverflow.com/questions/19573031/cant-push-to-github-because-of-larg
 
 10. Ignore a directory/ files
 https://stackoverflow.com/questions/343646/ignoring-directories-in-git-repos-on-windows
+
+12. Remove and change REPO:
+https://stackoverflow.com/questions/1221840/remote-origin-already-exists-on-git-push-to-a-new-repository
