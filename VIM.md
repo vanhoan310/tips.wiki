@@ -11,3 +11,8 @@ https://github.com/tomtom/tcomment_vim
 
 4. Buffer to tab
 https://vi.stackexchange.com/questions/4091/how-to-bind-a-set-of-buffers-to-a-tab
+
+5. Yank relative lines
+https://stackoverflow.com/questions/40653591/how-to-yank-relative-line
+
+https://stackoverflow.com/questions/6954755/delete-n-lines-in-the-up-direction-in-vim
