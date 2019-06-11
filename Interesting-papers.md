@@ -3,4 +3,5 @@ https://medium.com/@jonathan_hui/machine-learning-singular-value-decomposition-s
 2. LSH: fast approximation of nearest neighbors. Identify similar gene/ duplicated documents/ K-NN construction, find similar songs, etc, <br>
 https://towardsdatascience.com/fast-near-duplicate-image-search-using-locality-sensitive-hashing-d4c16058efcb <br>
 https://www.youtube.com/watch?v=LqcwaW2YE_c
-
+3. Multi-view clusterings:  data can be represented in various heterogeneous features or views <br>
+Large-Scale Multi-View Spectral Clustering via Bipartite Graph
