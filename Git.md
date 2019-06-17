@@ -34,3 +34,8 @@ https://stackoverflow.com/questions/343646/ignoring-directories-in-git-repos-on-
 
 12. Remove and change REPO:
 https://stackoverflow.com/questions/1221840/remote-origin-already-exists-on-git-push-to-a-new-repository
+
+13. Change repo (when download another github)
+https://stackoverflow.com/questions/2432764/how-to-change-the-uri-url-for-a-remote-git-repository
+<br>
+git push -u origin master
