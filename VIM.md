@@ -13,6 +13,9 @@ https://github.com/tomtom/tcomment_vim
 https://vi.stackexchange.com/questions/4091/how-to-bind-a-set-of-buffers-to-a-tab
 
 5. Yank relative lines
-https://stackoverflow.com/questions/40653591/how-to-yank-relative-line
-
+https://stackoverflow.com/questions/40653591/how-to-yank-relative-line <br>
 https://stackoverflow.com/questions/6954755/delete-n-lines-in-the-up-direction-in-vim
+
+6. Vim conf for python:
+https://github.com/fisadev/fisa-vim-config <br>
+http://fisadev.github.io/fisa-vim-config/
