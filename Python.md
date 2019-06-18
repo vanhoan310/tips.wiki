@@ -18,3 +18,6 @@ https://www.python.org/dev/peps/pep-0008/
 6. Important *
 https://www.python-course.eu/python3_properties.php
 
+7. Avoid reload data many times
+https://stackoverflow.com/questions/45807324/avoid-reloading-data-each-time-you-want-to-work-on-it-with-python
+
