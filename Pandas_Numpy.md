@@ -15,3 +15,6 @@ https://stackoverflow.com/questions/17071871/select-rows-from-a-dataframe-based-
 
 5. Conditional selection
 df = pd.DataFrame
+
+6. Numpy sort rows/columns
+https://gist.github.com/stevenvo/e3dad127598842459b68
