@@ -9,3 +9,6 @@ Large-Scale Multi-View Spectral Clustering via Bipartite Graph
 4. ML journal/conferences:
 journal thì có jmlr, ml, ai, jair
 hội thảo thì có neurips (trc đây là nips), icml, aaai, ijcai
+
+5. Clustering/ EM algorithm:
+https://www.youtube.com/watch?v=REypj2sy_5U
