@@ -11,4 +11,5 @@ journal thì có jmlr, ml, ai, jair
 hội thảo thì có neurips (trc đây là nips), icml, aaai, ijcai
 
 5. Clustering/ EM algorithm:
-https://www.youtube.com/watch?v=REypj2sy_5U
+https://www.youtube.com/watch?v=REypj2sy_5U <br>
+https://www.statisticshowto.datasciencecentral.com/em-algorithm-expectation-maximization/
