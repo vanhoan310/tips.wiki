@@ -5,3 +5,7 @@ https://towardsdatascience.com/fast-near-duplicate-image-search-using-locality-s
 https://www.youtube.com/watch?v=LqcwaW2YE_c
 3. Multi-view clusterings:  data can be represented in various heterogeneous features or views <br>
 Large-Scale Multi-View Spectral Clustering via Bipartite Graph
+
+4. ML journal/conferences:
+journal thì có jmlr, ml, ai, jair
+hội thảo thì có neurips (trc đây là nips), icml, aaai, ijcai
