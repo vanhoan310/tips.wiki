@@ -1,6 +1,6 @@
 1. __ML journal/conferences:
 journal thì có jmlr, ml, ai, jair
-hội thảo thì có neurips (trc đây là nips), icml, aaai, ijcai, IEEE International Conference on Big Data__
+hội thảo thì có neurips (trc đây là nips), icml, aaai, ijcai, IEEE International Conference on Big Data, KDD__
 
 1. SVD & PCA <br>
 https://medium.com/@jonathan_hui/machine-learning-singular-value-decomposition-svd-principal-component-analysis-pca-1d45e885e491
