@@ -19,3 +19,5 @@ https://stackoverflow.com/questions/6954755/delete-n-lines-in-the-up-direction-i
 6. Vim conf for python:
 https://github.com/fisadev/fisa-vim-config <br>
 http://fisadev.github.io/fisa-vim-config/
+
+7. zE: delete all folds
