@@ -13,3 +13,5 @@ Large-Scale Multi-View Spectral Clustering via Bipartite Graph
 5. Clustering/ EM algorithm:
 https://www.youtube.com/watch?v=REypj2sy_5U <br>
 https://www.statisticshowto.datasciencecentral.com/em-algorithm-expectation-maximization/
+
+6. Use symbolic link to add shared directory to multiple location
