@@ -15,3 +15,4 @@ https://www.youtube.com/watch?v=REypj2sy_5U <br>
 https://www.statisticshowto.datasciencecentral.com/em-algorithm-expectation-maximization/
 
 6. Use symbolic link to add shared directory to multiple location
+https://www.mkssoftware.com/docs/man1/ln.1.asp
