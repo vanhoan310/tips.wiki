@@ -10,4 +10,7 @@ https://terrytao.wordpress.com/career-advice/
 
 https://www.cs.jhu.edu/~jason/advice/how-to-find-research-problems.html
 
+t follow mấy sếp ở các hướng về toán <br>
+xem ngta ra techniques mới xong nghĩ cách dùng
+
 
