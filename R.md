@@ -54,3 +54,8 @@ http://www.linuxfromscratch.org/blfs/view/svn/general/gsl.html <br>
 [1] "/home/vanhoan310/R/x86_64-redhat-linux-gnu-library/3.5"
 [2] "/usr/lib64/R/library"                                  
 [3] "/usr/share/R/library" 
+
+12. Install Monocle 3:
+a. https://github.com/r-spatial/sf
+b. https://github.com/cole-trapnell-lab/monocle3/issues/234
+
