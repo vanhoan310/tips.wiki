@@ -57,5 +57,5 @@ http://www.linuxfromscratch.org/blfs/view/svn/general/gsl.html <br>
 
 12. Install Monocle 3:
 a. https://github.com/r-spatial/sf
-b. https://github.com/cole-trapnell-lab/monocle3/issues/234
+b. https://github.com/cole-trapnell-lab/monocle3/issues/234 https://community.rstudio.com/t/installing-gdal-2-0-on-redhat/24793/3
 
