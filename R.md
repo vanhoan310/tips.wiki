@@ -66,3 +66,9 @@ https://github.com/cole-trapnell-lab/monocle3/issues/234 <br>
 Here: https://github.com/cole-trapnell-lab/monocle3/tree/0.1.3 <br>
 Fedora pacakges: https://stackoverflow.com/questions/53389181/installing-the-r-package-rgeos-on-linux-geos-config-not-found-or-not-executab <br>
 
+<br>
+with gdal 
+https://gis.stackexchange.com/questions/263495/how-to-install-gdal-on-centos-7-4
+
+https://gis.stackexchange.com/questions/120101/building-gdal-with-libkml-support/120103#120103
+
