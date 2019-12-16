@@ -59,6 +59,10 @@ http://www.linuxfromscratch.org/blfs/view/svn/general/gsl.html <br>
 https://stackoverflow.com/questions/41839214/installation-path-not-writable-r-unable-to-update-packages
 
 12. Install Monocle 3:
-a. https://github.com/r-spatial/sf
-b. https://github.com/cole-trapnell-lab/monocle3/issues/234 https://community.rstudio.com/t/installing-gdal-2-0-on-redhat/24793/3
+a. https://github.com/r-spatial/sf <br>
+b. https://github.com/cole-trapnell-lab/monocle3/issues/234 <br>
+https://community.rstudio.com/t/installing-gdal-2-0-on-redhat/24793/3 <br>
+https://github.com/cole-trapnell-lab/monocle3/issues/234 <br>
+Here: https://github.com/cole-trapnell-lab/monocle3/tree/0.1.3 <br>
+Fedora pacakges: https://stackoverflow.com/questions/53389181/installing-the-r-package-rgeos-on-linux-geos-config-not-found-or-not-executab <br>
 
