@@ -55,6 +55,9 @@ http://www.linuxfromscratch.org/blfs/view/svn/general/gsl.html <br>
 [2] "/usr/lib64/R/library"                                  
 [3] "/usr/share/R/library" 
 
+12. Paths and permission 
+https://stackoverflow.com/questions/41839214/installation-path-not-writable-r-unable-to-update-packages
+
 12. Install Monocle 3:
 a. https://github.com/r-spatial/sf
 b. https://github.com/cole-trapnell-lab/monocle3/issues/234 https://community.rstudio.com/t/installing-gdal-2-0-on-redhat/24793/3
