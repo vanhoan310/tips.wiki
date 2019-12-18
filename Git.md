@@ -15,6 +15,9 @@ A git pull is what you would do to bring a local branch up-to-date with its remo
 
 5. Create and manage branches <br>
 https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
+<br>
+delete a branch <br>
+https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote
 
 6. Install git on local machine 
 http://joemaller.com/908/how-to-install-git-on-a-shared-host/
