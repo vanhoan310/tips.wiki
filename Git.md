@@ -14,8 +14,7 @@
 A git pull is what you would do to bring a local branch up-to-date with its remote version, while also updating your other remote-tracking branches.
 
 5. Create and manage branches <br>
-https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches
-<br>
+https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches <br>
 delete a branch <br>
 https://makandracards.com/makandra/621-git-delete-a-branch-local-or-remote
 
