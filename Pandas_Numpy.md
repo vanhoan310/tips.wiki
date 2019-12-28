@@ -18,3 +18,6 @@ df = pd.DataFrame
 
 6. Numpy sort rows/columns
 https://gist.github.com/stevenvo/e3dad127598842459b68
+
+7. Concat empty array
+https://stackoverflow.com/questions/22732589/concatenating-empty-array-in-numpy/22732845
