@@ -21,3 +21,15 @@ https://www.python-course.eu/python3_properties.php
 7. Avoid reload data many times
 https://stackoverflow.com/questions/45807324/avoid-reloading-data-each-time-you-want-to-work-on-it-with-python
 
+8. Add package to JupyterLab
+In order to make our pipe-line more reproducible, one should always run the Notebooks within the same conda enviroment using:
+source activate heterochromatin
+the enviroment used in our analysis can be reproduced with the py36.yml file.
+In Jupyterhub one will need to create a Jupyter Notebook kernel to launch this new enviromment, see for more details. After sourcing the desired enviroment:
+source activate heterochromatin
+python -m ipykernel install --user --name heterochromatin --display-name "Python (heterochromatin)"
+Go back to the Jupyterhub dashboard, reload the page, now you should have another option in the New menu that says heterochromatin. In order to use your new kernel with an existing notebook, click on the notebook file in the dashboard, it will launch with the default kernel, then you can change kernel from the top menu Kernel > Change kernel.
+In order to up-date/remove a Jupyterhub kernel. List the paths of all your kernels:
+jupyter kernelspec list
+Then simply uninstall your unwanted-kernel
+jupyter kernelspec uninstall unwanted-kernel
