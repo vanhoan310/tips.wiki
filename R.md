@@ -78,3 +78,5 @@ https://cran.r-project.org/bin/windows/base/rpatched.html <br>
 Install Rtool and R-testing
 https://cran.r-project.org/bin/windows/testing/rtools40.html <br>
 https://cran.r-project.org/bin/windows/Rtools/
+install_github("kthohr/BMR", INSTALL_opts="--no-multiarch") <br>
+https://github.com/kthohr/BMR/issues/34
