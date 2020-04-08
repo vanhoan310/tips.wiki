@@ -75,4 +75,5 @@ https://gis.stackexchange.com/questions/120101/building-gdal-with-libkml-support
 
 13. Install R 4.0
 Install Rtool and R-testing
-https://cran.r-project.org/bin/windows/testing/rtools40.html
+https://cran.r-project.org/bin/windows/testing/rtools40.html <br>
+https://cran.r-project.org/bin/windows/Rtools/
