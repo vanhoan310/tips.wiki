@@ -41,3 +41,10 @@ https://stackoverflow.com/questions/1221840/remote-origin-already-exists-on-git-
 https://stackoverflow.com/questions/2432764/how-to-change-the-uri-url-for-a-remote-git-repository
 <br>
 git push -u origin master
+
+14. We can create public key on server as normal.
+https://stackoverflow.com/questions/8588768/how-do-i-avoid-the-specification-of-the-username-and-password-at-every-git-push
+
+15. Fix the password prompt by switching from HTTPs to SSH:
+https://stackoverflow.com/questions/6565357/git-push-requires-username-and-password
+
