@@ -35,5 +35,7 @@ Then simply uninstall your unwanted-kernel
 jupyter kernelspec uninstall unwanted-kernel
 
 9. How to make a Python package:
-https://www.tutorialsteacher.com/python/python-package
+https://www.tutorialsteacher.com/python/python-package <br>
+https://packaging.python.org/tutorials/packaging-projects/
+Publish your code to pypi: python -m twine upload --repository pypi dist/* (don't use testpypi). 
 
