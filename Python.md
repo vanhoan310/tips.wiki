@@ -33,3 +33,7 @@ In order to up-date/remove a Jupyterhub kernel. List the paths of all your kerne
 jupyter kernelspec list
 Then simply uninstall your unwanted-kernel
 jupyter kernelspec uninstall unwanted-kernel
+
+9. How to make a Python package:
+https://www.tutorialsteacher.com/python/python-package
+
