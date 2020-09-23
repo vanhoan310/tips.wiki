@@ -80,3 +80,5 @@ https://cran.r-project.org/bin/windows/testing/rtools40.html <br>
 https://cran.r-project.org/bin/windows/Rtools/
 install_github("kthohr/BMR", INSTALL_opts="--no-multiarch") <br>
 https://github.com/kthohr/BMR/issues/34
+
+14. Use R script from Rstudio: /opt/R/3.6.3/lib64/R/bin/Rscript
