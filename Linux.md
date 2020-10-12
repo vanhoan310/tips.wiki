@@ -1,3 +1,5 @@
+Tutorial 
+https://docs.google.com/document/d/1ZqBPwVLZXqXUoo-GGVckBRYOeRORuAuf4hMzp1MNqIE/edit
 
 1. Add a shortcut to folder:
 https://unix.stackexchange.com/questions/52237/how-to-create-a-shortcut-to-a-folder-to-documents
