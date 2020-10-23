@@ -3,6 +3,8 @@
 https://docs.google.com/document/d/1vT4QiUeSAXc2YEU3LOCWgaZvYvUY6Dod3qrCvaUeepg/edit <br>
 2. Specific to SC3, SingleCellExperiment object
 https://docs.google.com/document/d/1_x12Gta9WsGMA3DUATxG6DypdwuwSNZDK2vr8P3PWrM/edit
+3. Plots
+https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/
 
 ## TIPS ##
 1. Install conda <br>
