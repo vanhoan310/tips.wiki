@@ -1,3 +1,7 @@
+1. How to use same setting as in server:
+copy ~/.vimrc to your current ~/.vimrc
+
+
 1. Code example with VIM:
 https://www.youtube.com/watch?v=F6-phM56H-Q
 
