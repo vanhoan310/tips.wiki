@@ -12,6 +12,8 @@ https://www.youtube.com/watch?v=5r6yzFEXajQ
 
 3. Comments:
 https://github.com/tomtom/tcomment_vim
+https://www.vim.org/scripts/download_script.php?src_id=23636
+# Install from .vba file
 
 4. Buffer to tab
 https://vi.stackexchange.com/questions/4091/how-to-bind-a-set-of-buffers-to-a-tab
