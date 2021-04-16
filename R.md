@@ -85,3 +85,5 @@ install_github("kthohr/BMR", INSTALL_opts="--no-multiarch") <br>
 https://github.com/kthohr/BMR/issues/34
 
 14. Use R script from Rstudio: /opt/R/3.6.3/lib64/R/bin/Rscript
+
+15. GIthub exceed request (need to setup a GITHUB PAT): https://www.youtube.com/watch?v=c14aqVC-Szo&ab_channel=TheCoatlessProfessor
