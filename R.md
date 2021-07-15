@@ -89,7 +89,7 @@ https://github.com/kthohr/BMR/issues/34
 15. GIthub exceed request (need to setup a GITHUB PAT): https://www.youtube.com/watch?v=c14aqVC-Szo&ab_channel=TheCoatlessProfessor
 
 16. GIT PAT
-github_pat(1)
-Sys.getenv("GITHUB_PAT")
-Sys.unsetenv("GITHUB_PAT")
-Sys.getenv("GITHUB_PAT")
+`github_pat(1)` <br>
+`Sys.getenv("GITHUB_PAT")` <br>
+`Sys.unsetenv("GITHUB_PAT")` <br>
+`Sys.getenv("GITHUB_PAT")`
