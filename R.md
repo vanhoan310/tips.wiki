@@ -1,4 +1,5 @@
 ## TUTORIAL ##
+__If a package can not be installed, using conda install r-package__
 1. Tutorial
 https://docs.google.com/document/d/1vT4QiUeSAXc2YEU3LOCWgaZvYvUY6Dod3qrCvaUeepg/edit <br>
 2. Specific to SC3, SingleCellExperiment object
