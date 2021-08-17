@@ -94,3 +94,31 @@ https://github.com/kthohr/BMR/issues/34
 `Sys.getenv("GITHUB_PAT")` <br>
 `Sys.unsetenv("GITHUB_PAT")` <br>
 `Sys.getenv("GITHUB_PAT")`
+
+17. Install R 4.1
+R41
+conda create --name R41
+conda activate R41 
+# conda install -c conda-forge r-base (avoid error, but not sure) 
+conda install -c r r-essentials
+# conda install -c conda-forge/label/gcc7 r-base
+
+Install additional yum software using conda, e.g., magic++ with conda. Search for software + annaconda
+
+conda install -c conda-forge r-rcpp
+conda install -c conda-forge boost-cpp
+conda install -c conda-forge imagemagick
+conda install -c anaconda xz
+conda install -c anaconda gmp
+
+Connect to the Rstudio
+https://github.com/grst/rstudio-server-conda
+(need to restart R studio)
+
+Some packages need install with conda, e.g., 
+conda install -c conda-forge r-cairo
+
+
+
+Source activate R41
+./local/serv port
