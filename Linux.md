@@ -23,8 +23,9 @@ May in <br>
 pass: 71020 <br>
 pale (1,2 -> 1,2 (chuc nang thu 2)), dat giay nam ngang
 
-9. EduVNP:
-1. Download version 2.2.1 from github https://github.com/eduvpn/python-eduvpn-client/releases/tag/2.2.1
-2. Go to folder: make
-3. Chose LMU server 
-4. Import the file certificate (VNP setting) to the certificate produced by EduVPN.
+9. EduVNP: <br>
+Download version 2.2.1 from github https://github.com/eduvpn/python-eduvpn-client/releases/tag/2.2.1 <br>
+Go to folder: make <br>
+Chose LMU server ([86] Ludwig-Maximilians-Universität München via LRZ-VPN) <br>
+Import the file certificate (VNP setting) to the certificate produced by EduVPN.
+
