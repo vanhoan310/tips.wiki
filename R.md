@@ -7,6 +7,7 @@ https://docs.google.com/document/d/1_x12Gta9WsGMA3DUATxG6DypdwuwSNZDK2vr8P3PWrM/
 3. Plots
 https://cedricscherer.netlify.app/2019/08/05/a-ggplot2-tutorial-for-beautiful-plotting-in-r/
 4. R for data science: https://r4ds.had.co.nz/transform.html
+5. Data transformation: https://www.guru99.com/r-dplyr-tutorial.html
 
 ## TIPS ##
 1. Install conda <br>
