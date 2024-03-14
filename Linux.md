@@ -29,3 +29,4 @@ Go to folder: make <br>
 Chose LMU server ([86] Ludwig-Maximilians-Universität München via LRZ-VPN) <br>
 Import the file certificate (VNP setting) to the certificate produced by EduVPN.
 
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/home/vanhoan310/miniconda3/envs/bootai/lib
