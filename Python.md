@@ -39,3 +39,10 @@ https://www.tutorialsteacher.com/python/python-package <br>
 https://packaging.python.org/tutorials/packaging-projects/
 Publish your code to pypi: python -m twine upload --repository pypi dist/* (don't use testpypi). 
 
+10. Error /lib64/libstdc++.so.6: version `CXXABI_1.3.9' not found
+https://stackoverflow.com/questions/49875588/importerror-lib64-libstdc-so-6-version-cxxabi-1-3-9-not-found
+
+11. Installation of SpiceFlow
+https://github.com/hongleir/SpaceFlow/issues/3
+
+
