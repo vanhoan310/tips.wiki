@@ -45,4 +45,4 @@ https://stackoverflow.com/questions/49875588/importerror-lib64-libstdc-so-6-vers
 11. Installation of SpiceFlow
 https://github.com/hongleir/SpaceFlow/issues/3
 
-
+12. Conda (when remove kernel we CAN"T use the package in capital (e.g., STAlinger -> stalinger)
