@@ -98,3 +98,6 @@ https://github.com/kthohr/BMR/issues/34
 
 17. Install R 4.1
 https://docs.google.com/document/d/1IqKr9nepRELPE0SQKRZV-tGAhQ2AC1Mk1bwtYvEj6a8/edit?usp=sharing
+
+18. Install package using conda:
+conda install conda-forge::r-rgdal
